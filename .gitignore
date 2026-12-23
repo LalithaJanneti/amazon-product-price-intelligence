@@ -1,0 +1,41 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Generated datasets
+artifacts/
+data/
+*.csv
+*.npz
+*.npy
+
+# Model files
+*.joblib
+*.pth
+*.pt
+*.safetensors
+*.bin
+
+# ZIP files
+*.zip
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
